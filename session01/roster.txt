@@ -1,0 +1,39 @@
+# ============================================================
+# GIT CLASS ROSTER — WALL OF FAME
+# ============================================================
+# INSTRUCTIONS FOR STUDENTS:
+# 1. Type your name on a new line below.
+# 2. Save this file.
+# 3. Commit and push your changes:
+#    git add roster.txt
+#    git commit -m "Add my name to class roster"
+#    git push origin main
+# ============================================================
+
+01. Instructor Demo
+02. Alex Chen
+03. Sarah Jenkins
+04. Michael Jordan
+05. Emily Watson
+06. David Miller
+07. Jessica Taylor
+08. James Anderson
+09. Sophia Martinez
+10. Daniel Thomas
+11. Olivia Garcia
+12. William Rodriguez
+13. Ava Lee
+14. Alexander Wright
+15. Isabella Lopez
+16. Ethan Hill
+17. Mia Scott
+18. Benjamin Green
+19. Charlotte Adams
+20. Lucas Baker
+21. Gouseraza
+22. charankv
+23.hello
+24.high
+25.Whattttt
+26.is
+
